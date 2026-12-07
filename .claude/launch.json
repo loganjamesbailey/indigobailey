@@ -3,8 +3,8 @@
   "configurations": [
     {
       "name": "indigobailey-dev",
-      "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev"],
+      "runtimeExecutable": "cargo",
+      "runtimeArgs": ["run"],
       "port": 3000
     }
   ]

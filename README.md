@@ -1,45 +1,20 @@
-# Site Template
+# Indigo Bailey
 
-A universal design system template for building websites with Next.js. Rooted in Dieter Rams' 10 principles, the Golden Ratio, Fibonacci spacing, and organic geometry.
+The personal site of Indigo Bailey, writer and creative. One page: navigation, an introduction, selected writing, and a contact form.
 
-## Quick Start
+## Run
 
 ```bash
-npm install
-npm run dev
+cargo test
+cargo run
 ```
 
-## How to Use This Template
+The server listens on `http://127.0.0.1:3000`. `PORT` chooses the port. `BIND` chooses the address and defaults to loopback.
 
-1. **Clone from template** (GitHub "Use this template" or `gh repo create --template`)
-2. **Edit `src/styles/project-tokens.css`** — define your project's colors and fonts
-3. **Build your pages** in `src/app/`
-4. **Tell Claude Code** your project's aesthetic and it will apply the full design system automatically (it reads `CLAUDE.md`)
+## Contact form
 
-## What Changes Per Project
+The form checks the name, email, and message, then drops the note. Nothing is stored or emailed. For a real reply, write to hello@indigobailey.life.
 
-| File | Changes? |
-|------|----------|
-| `CLAUDE.md` | Never |
-| `src/styles/design-tokens.css` | Never |
-| `src/styles/project-tokens.css` | Every project (colors + fonts) |
-| `src/app/` | Every project (content + pages) |
+## Design
 
-## Design System Overview
-
-- **Spacing:** Fibonacci sequence (4, 7, 11, 18, 29, 47, 76, 123, 199)
-- **Type scale:** Golden ratio steps (each size = previous x 1.618)
-- **Border radii:** Asymmetric petal-inspired curves
-- **Colors:** 7-group architecture (primary, secondary, accent, signature, warm, dark, light)
-- **Layouts:** Golden ratio splits (61.8% / 38.2%)
-- **Fonts:** Exactly 3 per project (display, body, accent)
-
-See `docs/universal-design-principles.html` for an interactive visual reference.
-
-See `docs/examples/victorian-dahlia-tokens.css` for an example project expression.
-
-## Tech Stack
-
-- Next.js (App Router) + TypeScript
-- Tailwind CSS + CSS custom properties
-- Dark theme default
+Spacing, type, and color follow `CLAUDE.md`. The tokens live in `src/styles/` and are served with the page.
